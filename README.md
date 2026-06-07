@@ -51,3 +51,15 @@ npx degit NEBULA-TECHLAB/nebula-skills/<slug> ~/.claude/skills/<slug>
 1. Crée (ou édite) `<slug>/SKILL.md` avec un frontmatter `name` + `description`.
 2. Rédige les instructions, ajoute les ressources si besoin.
 3. Commit + push. Le bouton « Installer » du back-office pointe déjà ici.
+
+## Agents
+
+Les agents (assistants autonomes spécialisés) vivent dans `agents/<slug>.md` (un fichier par agent).
+
+### Installer un agent
+
+```bash
+mkdir -p ~/.claude/agents && curl -fsSL https://raw.githubusercontent.com/NEBULA-TECHLAB/nebula-skills/main/agents/<slug>.md -o ~/.claude/agents/<slug>.md
+```
+
+Disponibles : `ui-ux-pro-max`, `frontend-designer`, `code-reviewer`, `senior-backend`.
